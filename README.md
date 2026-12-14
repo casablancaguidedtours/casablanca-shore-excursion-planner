@@ -22,3 +22,18 @@ This planner also helps travellers comparing a Casablanca layover tour, a CMN ai
 - Cruise shore excursions: https://casablancaguidedtours.com/casablanca-shore-excursions
 - Website: https://casablancaguidedtours.com
 - WhatsApp: +212 701 664 704
+
+
+## More Casablanca guides
+
+**Book this tour:** [Book a Casablanca shore excursion](https://www.casablancaguidedtours.com/casablanca-shore-excursions)
+
+More guides from Casablanca Guided Tours:
+
+- [Casablanca layover tour guide for CMN](https://casablancaguidedtours.github.io/casablanca-layover-tour-guide/)
+- [Casablanca shore excursion guide](https://casablancaguidedtours.github.io/casablanca-shore-excursion-guide/)
+- [Casablanca airport transfer guide](https://casablancaguidedtours.github.io/casablanca-airport-transfer-guide/)
+- [Hassan II Mosque guide](https://casablancaguidedtours.github.io/casablanca-hassan-ii-mosque-guide/)
+- [Casablanca private driver guide](https://casablancaguidedtours.github.io/casablanca-private-driver-guide/)
+- [Casablanca family tour guide](https://casablancaguidedtours.github.io/casablanca-family-tour-guide/)
+- [Casablanca honeymoon tour guide](https://casablancaguidedtours.github.io/casablanca-honeymoon-tour-guide/)
