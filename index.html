@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Casablanca Cruise Shore Excursion Planner</title><style>body{font-family:system-ui,Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}h1{font-size:28px}label{font-weight:700}.result{font-size:20px;background:#eef6ee;border:1px solid #9cc49c;padding:16px;border-radius:8px;margin-top:16px}.warn{color:#8a3d00;background:#fff3e0;border:1px solid #e0a060;padding:12px;border-radius:8px;margin-top:12px}</style></head>
+<body>
+<h1>Casablanca Cruise Shore Excursion Planner</h1>
+<p>A cruise shore excursion in Casablanca starts at the cruise port. This all-aboard calculator helps cruise passengers work out how much time they really have in the city.</p>
+<label for="hours">Hours ashore (from docking to all-aboard)</label><br>
+<input id="hours" type="number" min="1" max="24" step="0.5" value="8"> <button onclick="calc()">Calculate my city time</button>
+<div class="result" id="out"></div>
+<div class="warn" id="warn"></div>
+<h2>How the timing works</h2>
+<ul><li>Allow about 20 minutes from gangway to the port gate.</li><li>Be back at the gate 1 hour before all-aboard.</li><li>City time = hours ashore minus about 1 hour 50 minutes.</li><li>8 hours ashore is about 6 hours 10 minutes in the city.</li></ul>
+<h2>What fits</h2>
+<p>With 8 hours ashore, a private Casablanca tour can usually include the Hassan II Mosque, the Old Medina, the Habous Quarter and the Corniche Ain Diab. Hassan II Mosque guided visits run Saturday to Thursday at 09:00, 10:00, 11:00 and 14:00, with an extra 15:00 slot in summer; on Friday at 09:00, 10:00 and 14:00.</p>
+<p><strong>Marrakech needs 12 hours or more ashore.</strong> Do not plan Marrakech on a shorter cruise stop.</p>
+<p>Plan a cruise shore excursion: <a href="https://casablancaguidedtours.com/casablanca-shore-excursions">casablancaguidedtours.com/casablanca-shore-excursions</a><br>WhatsApp: +212 701 664 704</p>
+<script>function fmt(h){var hh=Math.floor(h),mm=Math.round((h-hh)*60);if(mm===60){hh++;mm=0}return hh+'h '+String(mm).padStart(2,'0')+'m'}function calc(){var v=parseFloat(document.getElementById('hours').value);if(!v||v<=0){document.getElementById('out').textContent='Enter your hours ashore.';return}var city=v-1.833;document.getElementById('out').textContent=v+' hours ashore = about '+fmt(Math.max(0,city))+' in the city.';document.getElementById('warn').textContent=v<12?'Marrakech needs 12 hours or more ashore — with '+v+' hours ashore, stay in Casablanca.':''}calc();</script>
+</body></html>
